@@ -1,9 +1,10 @@
-# Dev environment
-pip
-autopep8
-
-# App
-asgiref==3.7.2
-Django==5.0.13
-sqlparse==0.4.4
-typing_extensions==4.9.0
+Django>=4.0.0
+pandas
+pandas-gbq
+google-cloud-bigquery
+matplotlib
+openpyxl
+plotly>=5.0.0
+gspread
+google-auth
+google-auth-oauthlib
